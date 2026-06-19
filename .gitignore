@@ -1,0 +1,43 @@
+# Binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bioskop-backend
+
+# Test binary
+*.test
+
+# Output
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Temp
+tmp/
+tmp/**
+
+# Mockup files
+mockup*
+
+# Go
+go.work
+go.work.sum
+
+# Logs
+*.log
